@@ -21,17 +21,6 @@
   "access": "東武東上線「大山」徒歩8分",
   "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F340%2F22283340%2F22283340_0001.jpg&w=192&h=144"
  },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21397346/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21397346/",
-  "name": "2026年7月末フルリノベーション完成♪ハッピーロード商店街徒歩8分♪",
-  "price": 7780,
-  "area": 70.1,
-  "layout": "3LDK",
-  "built": "2006年3月",
-  "access": "東武東上線「大山」徒歩8分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F346%2F21397346%2F21397346_0019.jpg&w=192&h=144"
- },
  "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22138548/": {
   "site": "SUUMO",
   "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22138548/",
@@ -64,6 +53,17 @@
   "built": "2000年5月",
   "access": "東武東上線「大山」徒歩10分",
   "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F223%2F20001223%2F20001223_0011.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21662560/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21662560/",
+  "name": "広大な敷地内に緑豊かな「杜」が安らぎの空間を演出する３ＬＤＫレジデンス",
+  "price": 11780,
+  "area": 76.41,
+  "layout": "3LDK",
+  "built": "2023年9月",
+  "access": "東武東上線「大山」徒歩7分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F560%2F21662560%2F21662560_0001.jpg&w=192&h=144"
  },
  "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20310847/": {
   "site": "SUUMO",
@@ -296,6 +296,17 @@
   "access": "東武東上線「大山」徒歩3分",
   "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F848%2F79070848%2F79070848_0005.jpg&w=192&h=144"
  },
+ "https://www.homes.co.jp/mansion/b-35007060000124/": {
+  "site": "HOME'S",
+  "url": "https://www.homes.co.jp/mansion/b-35007060000124/",
+  "name": "ジオ板橋大山",
+  "price": 8590,
+  "area": 68.61,
+  "layout": "3LDK",
+  "built": "",
+  "access": "東武東上線 大山駅 徒歩6分",
+  "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500706%2Fsale%2F124%2F2%2F1%2Fkgwb.jpg&width=208&height=138"
+ },
  "https://www.homes.co.jp/mansion/b-35006120000135/": {
   "site": "HOME'S",
   "url": "https://www.homes.co.jp/mansion/b-35006120000135/",
@@ -306,17 +317,6 @@
   "built": "",
   "access": "東武東上線 大山駅 徒歩7分",
   "image": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500612%2Fsale%2F135%2F2%2F2%2F1r0y.jpg&width=208&height=138"
- },
- "https://www.homes.co.jp/mansion/b-35006120000142/": {
-  "site": "HOME'S",
-  "url": "https://www.homes.co.jp/mansion/b-35006120000142/",
-  "name": "ザ・パークハウス板橋大山大楠ノ杜",
-  "price": 10980,
-  "area": 76.52,
-  "layout": "3LDK",
-  "built": "",
-  "access": "東武東上線 大山駅 徒歩7分",
-  "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500612%2Fsale%2F142%2F2%2F3%2Fnluz.jpg&width=208&height=138"
  },
  "https://www.homes.co.jp/mansion/b-35007040000524/": {
   "site": "HOME'S",
@@ -791,26 +791,26 @@
   "image": null,
   "access": "東武東上線 「大山」駅 徒歩10分"
  },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21662560/": {
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21397346/": {
   "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21662560/",
-  "name": "広大な敷地内に緑豊かな「杜」が安らぎの空間を演出する３ＬＤＫレジデンス",
-  "price": 11780,
-  "area": 76.41,
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21397346/",
+  "name": "2026年7月末フルリノベーション完成♪ハッピーロード商店街徒歩8分♪",
+  "price": 7780,
+  "area": 70.1,
   "layout": "3LDK",
-  "built": "2023年9月",
-  "access": "東武東上線「大山」徒歩7分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F560%2F21662560%2F21662560_0001.jpg&w=192&h=144"
+  "built": "2006年3月",
+  "access": "東武東上線「大山」徒歩8分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F346%2F21397346%2F21397346_0019.jpg&w=192&h=144"
  },
- "https://www.homes.co.jp/mansion/b-35007060000124/": {
+ "https://www.homes.co.jp/mansion/b-35006120000142/": {
   "site": "HOME'S",
-  "url": "https://www.homes.co.jp/mansion/b-35007060000124/",
-  "name": "ジオ板橋大山",
-  "price": 8590,
-  "area": 68.61,
+  "url": "https://www.homes.co.jp/mansion/b-35006120000142/",
+  "name": "ザ・パークハウス板橋大山大楠ノ杜",
+  "price": 10980,
+  "area": 76.52,
   "layout": "3LDK",
   "built": "",
-  "access": "東武東上線 大山駅 徒歩6分",
-  "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500706%2Fsale%2F124%2F2%2F1%2Fkgwb.jpg&width=208&height=138"
+  "access": "東武東上線 大山駅 徒歩7分",
+  "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500612%2Fsale%2F142%2F2%2F3%2Fnluz.jpg&width=208&height=138"
  }
 }
