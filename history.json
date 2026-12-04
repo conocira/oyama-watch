@@ -329,9 +329,9 @@
    }
   ],
   "status": "掲載中",
-  "last_seen": "2026-12-01",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F346%2F21397346%2F21397346_0019.jpg&w=192&h=144",
-  "miss": 2
+  "last_seen": "2026-12-04",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F346%2F21397346%2F21397346_0001.jpg&w=192&h=144",
+  "miss": 0
  },
  "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20746905/": {
   "name": "野村の仲介＋高田馬場センター・最上階10階／南西向き住戸",
@@ -1125,7 +1125,7 @@
   "status": "掲載中",
   "last_seen": "2026-12-03",
   "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500706%2Fsale%2F124%2F2%2F1%2Fkgwb.jpg&width=208&height=138",
-  "miss": 1
+  "miss": 2
  },
  "https://www.homes.co.jp/mansion/b-1267650039045/#room1": {
   "name": "シーアイマンション池袋西",
@@ -3330,7 +3330,7 @@
   "status": "掲載中",
   "image": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500612%2Fsale%2F135%2F2%2F2%2F1r0y.jpg&width=208&height=138",
   "last_seen": "2026-12-04",
-  "miss": 0
+  "miss": 1
  },
  "https://www.homes.co.jp/mansion/b-1392850001629/#room3": {
   "name": "ザ・パークハウス板橋大山大楠ノ杜",
@@ -3709,10 +3709,12 @@
     "price": 10980
    }
   ],
-  "status": "掲載中",
+  "status": "掲載終了",
   "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500612%2Fsale%2F142%2F2%2F3%2Fnluz.jpg&width=208&height=138",
   "last_seen": "2026-12-01",
-  "miss": 2
+  "miss": 3,
+  "ended": "2026-12-04",
+  "days_listed": 61
  },
  "https://www.homes.co.jp/mansion/b-35006120000142/#room1": {
   "name": "ザ・パークハウス板橋大山大楠ノ杜",
@@ -4340,7 +4342,7 @@
    }
   ],
   "status": "掲載中",
-  "image": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3501070%2Fsale%2F70%2F1%2F2%2Fho9d.jpg",
+  "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3501070%2Fsale%2F70%2F11%2F3%2Fmmf1.jpg",
   "last_seen": "2026-12-04",
   "miss": 0
  },
@@ -4377,6 +4379,10 @@
    {
     "date": "2026-11-21",
     "price": 4299
+   },
+   {
+    "date": "2026-12-04",
+    "price": 4199
    }
   ],
   "status": "掲載中",
@@ -4799,7 +4805,7 @@
   "status": "掲載中",
   "image": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F135811%2Fsale%2F13560%2F11%2F3%2F90g7.jpg",
   "last_seen": "2026-12-04",
-  "miss": 0
+  "miss": 1
  },
  "https://www.athome.co.jp/mansion/1187735710/": {
   "name": "藤和シティホームズ板橋大山弐番館 9階 ３ＬＤＫ",
@@ -5000,6 +5006,113 @@
   ],
   "status": "掲載中",
   "image": "https://www.athome.co.jp/image_files/path/w3U6xj8X3izpqSWGfKqnJQ==",
+  "last_seen": "2026-12-04",
+  "miss": 0
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22329808/": {
+  "name": "駅徒歩3分×角住戸×2沿線利用可能×日々の暮らしをペットと共に",
+  "building": "駅徒歩3分×角住戸×2沿線利用可能×日々の暮らしをペットと共に",
+  "site": "SUUMO",
+  "area": 66.74,
+  "built": "2012年9月",
+  "first_seen": "2026-12-04",
+  "prices": [
+   {
+    "date": "2026-12-04",
+    "price": 7980
+   }
+  ],
+  "status": "掲載中",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F808%2F22329808%2F22329808_0002.jpg&w=192&h=144",
+  "last_seen": "2026-12-04",
+  "miss": 0
+ },
+ "https://www.homes.co.jp/mansion/b-35012180000056/": {
+  "name": "ザ・パークハウス板橋大山大楠ノ杜",
+  "building": "ザ・パークハウス板橋大山大楠ノ杜",
+  "site": "HOME'S",
+  "area": 87.73,
+  "built": "",
+  "first_seen": "2026-12-04",
+  "prices": [
+   {
+    "date": "2026-12-04",
+    "price": 14990
+   }
+  ],
+  "status": "掲載中",
+  "image": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3501218%2Fsale%2F56%2F2%2F3%2F8uo4.jpg&width=208&height=138",
+  "last_seen": "2026-12-04",
+  "miss": 0
+ },
+ "https://www.homes.co.jp/mansion/b-1420270003746/": {
+  "name": "ライオンズステーションプラザ大山",
+  "building": "ライオンズステーションプラザ大山",
+  "site": "HOME'S",
+  "area": 60.76,
+  "built": "1997年03月（築30年）",
+  "first_seen": "2026-12-04",
+  "prices": [
+   {
+    "date": "2026-12-04",
+    "price": 7500
+   }
+  ],
+  "status": "掲載中",
+  "image": "https://image3.homes.jp/smallimg/image.php?file=https%3A%2F%2Fcdn-lambda-img.cloud.ielove.jp%2Fimage%2Fsale%2Faefea41a%2F15738_122304_22_132000_132000.jpg%3Ft%3D20261204141716",
+  "last_seen": "2026-12-04",
+  "miss": 0
+ },
+ "https://www.homes.co.jp/mansion/b-1358110013560/#room1": {
+  "name": "コープ大山",
+  "building": "コープ大山",
+  "site": "HOME'S",
+  "area": 64.92,
+  "built": "1979年09月（築48年）",
+  "first_seen": "2026-12-04",
+  "prices": [
+   {
+    "date": "2026-12-04",
+    "price": 4299
+   }
+  ],
+  "status": "掲載中",
+  "image": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F135811%2Fsale%2F13560%2F11%2F3%2F90g7.jpg",
+  "last_seen": "2026-12-04",
+  "miss": 0
+ },
+ "https://www.homes.co.jp/mansion/b-1358110013560/#room2": {
+  "name": "コープ大山",
+  "building": "コープ大山",
+  "site": "HOME'S",
+  "area": 64.92,
+  "built": "1979年09月（築48年）",
+  "first_seen": "2026-12-04",
+  "prices": [
+   {
+    "date": "2026-12-04",
+    "price": 4199
+   }
+  ],
+  "status": "掲載中",
+  "image": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F155221%2Fsale%2F4602%2F11%2F7%2Fr6yd.jpg",
+  "last_seen": "2026-12-04",
+  "miss": 0
+ },
+ "https://www.athome.co.jp/mansion/1033391287/": {
+  "name": "サンクレイドル板橋区役所前 6階 ３ＬＤＫ",
+  "building": "サンクレイドル板橋区役所前",
+  "site": "at home",
+  "area": 66.74,
+  "built": "2012年9月（築14年4ヶ月）",
+  "first_seen": "2026-12-04",
+  "prices": [
+   {
+    "date": "2026-12-04",
+    "price": 7980
+   }
+  ],
+  "status": "掲載中",
   "last_seen": "2026-12-04",
   "miss": 0
  }
