@@ -384,16 +384,16 @@
   "access": "東武東上線 大山駅 徒歩7分",
   "image": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F109083%2Fsale%2F5191%2F2%2F3%2Fodbd.jpg&width=208&height=138"
  },
- "https://www.homes.co.jp/mansion/b-35006120000135/": {
+ "https://www.homes.co.jp/mansion/b-1420270003746/": {
   "site": "HOME'S",
-  "url": "https://www.homes.co.jp/mansion/b-35006120000135/",
-  "name": "ザ・パークハウス板橋大山大楠ノ杜",
-  "price": 10580,
-  "area": 71.39,
+  "url": "https://www.homes.co.jp/mansion/b-1420270003746/",
+  "name": "ライオンズステーションプラザ大山",
+  "price": 6980,
+  "area": 60.76,
   "layout": "3LDK",
   "built": "",
-  "access": "東武東上線 大山駅 徒歩7分",
-  "image": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500612%2Fsale%2F135%2F2%2F2%2F1r0y.jpg&width=208&height=138"
+  "access": "東武東上線 大山駅 徒歩1分",
+  "image": "https://image2.homes.jp/smallimg/image.php?file=https%3A%2F%2Fcdn-lambda-img.cloud.ielove.jp%2Fimage%2Fsale%2Faefea41a%2F15738_122304_3_132000_132000.jpg%3Ft%3D20261204141716&width=208&height=138"
  },
  "https://www.homes.co.jp/mansion/b-1420270003746/#room1": {
   "site": "HOME'S",
@@ -416,6 +416,17 @@
   "built": "1997年03月（築30年）",
   "access": "東武東上線 大山駅 徒歩1分",
   "image": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3501219%2Fsale%2F74%2F11%2F3%2F7qoh.jpg"
+ },
+ "https://www.homes.co.jp/mansion/b-1267650040272/": {
+  "site": "HOME'S",
+  "url": "https://www.homes.co.jp/mansion/b-1267650040272/",
+  "name": "藤和シティホームズ板橋大山弐番館",
+  "price": 6790,
+  "area": 59.52,
+  "layout": "3LDK",
+  "built": "1995年11月（築32年）",
+  "access": "東武東上線 大山駅 徒歩5分",
+  "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F126765%2Fsale%2F40272%2F11%2F3%2Fte52.jpg"
  },
  "https://www.homes.co.jp/mansion/b-37263040000118/": {
   "site": "HOME'S",
@@ -460,17 +471,6 @@
   "built": "2024年08月（築3年）",
   "access": "東武東上線 大山駅 徒歩8分",
   "image": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500704%2Fsale%2F524%2F11%2F6%2F5x5r.jpg"
- },
- "https://www.homes.co.jp/mansion/b-1267650040272/": {
-  "site": "HOME'S",
-  "url": "https://www.homes.co.jp/mansion/b-1267650040272/",
-  "name": "藤和シティホームズ板橋大山弐番館",
-  "price": 6790,
-  "area": 59.52,
-  "layout": "3LDK",
-  "built": "1995年11月（築32年）",
-  "access": "東武東上線 大山駅 徒歩5分",
-  "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F126765%2Fsale%2F40272%2F11%2F3%2Fte52.jpg"
  },
  "https://www.homes.co.jp/mansion/b-1358110013560/#room1": {
   "site": "HOME'S",
@@ -747,10 +747,10 @@
   "image": null,
   "access": "東武東上線 「大山」駅 徒歩10分"
  },
- "https://www.athome.co.jp/mansion/1175523637/": {
+ "https://www.athome.co.jp/mansion/1022402991/": {
   "site": "at home",
-  "url": "https://www.athome.co.jp/mansion/1175523637/",
-  "name": "ザ・パークハウス板橋大山大楠ノ杜 ５１４ ３ＬＤＫ",
+  "url": "https://www.athome.co.jp/mansion/1022402991/",
+  "name": "ザ・パークハウス板橋大山大楠ノ杜 5階 ３ＬＤＫ",
   "price": 14990,
   "area": 87.73,
   "layout": "3LDK",
@@ -758,10 +758,10 @@
   "image": null,
   "access": "東武東上線 「大山」駅 徒歩7分"
  },
- "https://www.athome.co.jp/mansion/1022402991/": {
+ "https://www.athome.co.jp/mansion/1175523637/": {
   "site": "at home",
-  "url": "https://www.athome.co.jp/mansion/1022402991/",
-  "name": "ザ・パークハウス板橋大山大楠ノ杜 5階 ３ＬＤＫ",
+  "url": "https://www.athome.co.jp/mansion/1175523637/",
+  "name": "ザ・パークハウス板橋大山大楠ノ杜 ５１４ ３ＬＤＫ",
   "price": 14990,
   "area": 87.73,
   "layout": "3LDK",
@@ -956,16 +956,16 @@
   "image": null,
   "access": "東武東上線 「大山」駅 徒歩10分"
  },
- "https://www.homes.co.jp/mansion/b-1420270003746/": {
+ "https://www.homes.co.jp/mansion/b-35006120000135/": {
   "site": "HOME'S",
-  "url": "https://www.homes.co.jp/mansion/b-1420270003746/",
-  "name": "ライオンズステーションプラザ大山",
-  "price": 6980,
-  "area": 60.76,
+  "url": "https://www.homes.co.jp/mansion/b-35006120000135/",
+  "name": "ザ・パークハウス板橋大山大楠ノ杜",
+  "price": 10580,
+  "area": 71.39,
   "layout": "3LDK",
   "built": "",
-  "access": "東武東上線 大山駅 徒歩1分",
-  "image": "https://image2.homes.jp/smallimg/image.php?file=https%3A%2F%2Fcdn-lambda-img.cloud.ielove.jp%2Fimage%2Fsale%2Faefea41a%2F15738_122304_3_132000_132000.jpg%3Ft%3D20261204141716&width=208&height=138"
+  "access": "東武東上線 大山駅 徒歩7分",
+  "image": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500612%2Fsale%2F135%2F2%2F2%2F1r0y.jpg&width=208&height=138"
  },
  "https://www.homes.co.jp/mansion/b-1358110013560/": {
   "site": "HOME'S",
