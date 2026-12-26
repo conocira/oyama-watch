@@ -1,25 +1,377 @@
 {
- "https://www.homes.co.jp/mansion/b-1472980000434/": {
-  "site": "HOME'S",
-  "url": "https://www.homes.co.jp/mansion/b-1472980000434/",
-  "name": "Brillia板橋大山",
-  "price": 8980,
-  "area": 67.1,
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22505238/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22505238/",
+  "name": "都営三田線「板橋区役所前」駅徒歩5分2010年10月築×15階建最上階",
+  "price": 8680,
+  "area": 67.32,
   "layout": "3LDK",
-  "built": "2012年10月（築15年）",
-  "access": "東武東上線 大山駅 徒歩6分",
-  "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F147298%2Fsale%2F434%2F11%2F1%2Fel51.jpg"
+  "built": "2010年10月",
+  "access": "東武東上線「大山」徒歩6分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F238%2F22505238%2F22505238_0004.jpg&w=192&h=144"
  },
- "https://www.homes.co.jp/mansion/b-35007060000124/": {
-  "site": "HOME'S",
-  "url": "https://www.homes.co.jp/mansion/b-35007060000124/",
-  "name": "ジオ板橋大山",
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22293183/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22293183/",
+  "name": "熊野町（大山駅） 6480万円",
+  "price": 6480,
+  "area": 64.96,
+  "layout": "3LDK",
+  "built": "2000年5月",
+  "access": "東武東上線「大山」徒歩10分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F183%2F22293183%2F22293183_0001.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20001223/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20001223/",
+  "name": "角部屋住戸♪内装工事(25年9月完工済)",
+  "price": 6680,
+  "area": 64.96,
+  "layout": "3LDK",
+  "built": "2000年5月",
+  "access": "東武東上線「大山」徒歩10分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F223%2F20001223%2F20001223_0011.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22412618/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22412618/",
+  "name": "■1階テラス専用庭のあるお部屋■2025年共用部大規模修繕工事実施",
+  "price": 6980,
+  "area": 66.32,
+  "layout": "3LDK",
+  "built": "2012年7月",
+  "access": "東武東上線「大山」徒歩8分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F618%2F22412618%2F22412618_0040.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22064065/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22064065/",
+  "name": "大京穴吹不動産が売主のリノベーション物件×南向き角住戸",
+  "price": 7448,
+  "area": 75.55,
+  "layout": "3LDK",
+  "built": "2003年1月",
+  "access": "東武東上線「大山」徒歩8分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F065%2F22064065%2F22064065_0010.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22283340/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22283340/",
+  "name": "内廊下設計×2024年築×子育て利便の住まい",
+  "price": 7580,
+  "area": 67.72,
+  "layout": "3LDK",
+  "built": "2024年8月",
+  "access": "東武東上線「大山」徒歩8分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F340%2F22283340%2F22283340_0018.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22329808/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22329808/",
+  "name": "駅徒歩3分×角住戸×2沿線利用可能×日々の暮らしをペットと共に",
+  "price": 7980,
+  "area": 66.74,
+  "layout": "3LDK",
+  "built": "2012年9月",
+  "access": "東武東上線「大山」徒歩10分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F808%2F22329808%2F22329808_0014.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21912240/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21912240/",
+  "name": "■三井のリハウス■南向きバルコニー、陽当り良好三井不動産(株)旧分譲",
+  "price": 8780,
+  "area": 85.54,
+  "layout": "3LDK",
+  "built": "2003年1月",
+  "access": "東武東上線「大山」徒歩8分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F240%2F21912240%2F21912240_0010.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22346776/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22346776/",
+  "name": "【当社売主】新規リノベーション実施15階建14階部分、角住戸",
+  "price": 9970,
+  "area": 65.95,
+  "layout": "3LDK",
+  "built": "2012年2月",
+  "access": "東武東上線「大山」徒歩4分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F776%2F22346776%2F22346776_0002.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22343992/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22343992/",
+  "name": "【当社売主物件】7階部分／東南・南西角住戸／ペット飼育可（※細則有）",
+  "price": 11970,
+  "area": 77.78,
+  "layout": "3LDK",
+  "built": "2023年9月",
+  "access": "東武東上線「大山」徒歩7分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F992%2F22343992%2F22343992_0002.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22138548/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22138548/",
+  "name": "◆当社売主◆2023年築・北東角部屋　約20.1帖の開放感のあるLDK",
+  "price": 14990,
+  "area": 87.73,
+  "layout": "3LDK",
+  "built": "2023年9月",
+  "access": "東武東上線「大山」徒歩7分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F548%2F22138548%2F22138548_0001.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20310847/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20310847/",
+  "name": "【売主物件】◎再開発の進む大山◎南向き×上層階◎リノベ6月末完成",
+  "price": 4099,
+  "area": 64.92,
+  "layout": "3LDK",
+  "built": "1979年9月",
+  "access": "東武東上線「大山」徒歩9分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F847%2F20310847%2F20310847_0021.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21477157/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21477157/",
+  "name": "栄町（大山駅） 4280万円",
+  "price": 4280,
+  "area": 58.67,
+  "layout": "3LDK",
+  "built": "1995年3月",
+  "access": "東武東上線「大山」徒歩8分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F157%2F21477157%2F21477157_0001.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22340193/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22340193/",
+  "name": "大山東町（大山駅） 6490万円",
+  "price": 6490,
+  "area": 59.52,
+  "layout": "3LDK",
+  "built": "1995年11月",
+  "access": "東武東上線「大山」徒歩5分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F193%2F22340193%2F22340193_0001.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22193279/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22193279/",
+  "name": "【当社売主】大山駅徒歩5分×9階角住戸！収納充実のリノベーション物件",
+  "price": 6490,
+  "area": 59.52,
+  "layout": "3LDK",
+  "built": "1995年11月",
+  "access": "東武東上線「大山」徒歩5分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F279%2F22193279%2F22193279_0001.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22199279/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22199279/",
+  "name": "■商店街のある大山駅まで徒歩5分■ペット飼育可と暮らせる3LDK角部屋",
+  "price": 6490,
+  "area": 59.52,
+  "layout": "3LDK",
+  "built": "1995年11月",
+  "access": "東武東上線「大山」徒歩5分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F279%2F22199279%2F22199279_0033.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21884318/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21884318/",
+  "name": "リフォーム済み×南西角部屋　◇室内大変綺麗です◇",
+  "price": 6680,
+  "area": 64.96,
+  "layout": "3LDK",
+  "built": "2000年6月",
+  "access": "東武東上線「大山」徒歩10分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F318%2F21884318%2F21884318_0001.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22342409/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22342409/",
+  "name": "大山町（大山駅） 6980万円",
+  "price": 6980,
+  "area": 60.76,
+  "layout": "3LDK",
+  "built": "1997年3月",
+  "access": "東武東上線「大山」徒歩1分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F409%2F22342409%2F22342409_0001.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21397346/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21397346/",
+  "name": "2026年7月末フルリノベーション完成♪ハッピーロード商店街徒歩8分♪",
+  "price": 7480,
+  "area": 70.1,
+  "layout": "3LDK",
+  "built": "2006年3月",
+  "access": "東武東上線「大山」徒歩8分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F346%2F21397346%2F21397346_0001.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22407287/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22407287/",
+  "name": "2025年新築　築浅マンション。池袋へ5分の快適アクセス【大山】駅徒歩６分。",
+  "price": 7980,
+  "area": 68.4,
+  "layout": "3LDK",
+  "built": "2025年1月",
+  "access": "東武東上線「大山」徒歩6分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F287%2F22407287%2F22407287_0001.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21977883/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21977883/",
+  "name": "仲町（大山駅） 8180万円",
+  "price": 8180,
+  "area": 68.47,
+  "layout": "3LDK",
+  "built": "2025年1月",
+  "access": "東武東上線「大山」徒歩6分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F883%2F21977883%2F21977883_0022.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21846595/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21846595/",
+  "name": "「大山」駅徒歩6分。2025年築、充実の共用施設とゆとりの3LDK住戸",
+  "price": 8190,
+  "area": 68.4,
+  "layout": "3LDK",
+  "built": "2025年1月",
+  "access": "東武東上線「大山」徒歩6分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F595%2F21846595%2F21846595_0001.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21088887/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21088887/",
+  "name": "大山町（大山駅） 8280万円",
+  "price": 8280,
+  "area": 63.27,
+  "layout": "3LDK",
+  "built": "2012年2月",
+  "access": "東武東上線「大山」徒歩4分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F887%2F21088887%2F21088887_0038.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20746905/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20746905/",
+  "name": "野村の仲介＋高田馬場センター・最上階10階／南西向き住戸",
   "price": 8590,
   "area": 68.61,
   "layout": "3LDK",
+  "built": "2025年1月",
+  "access": "東武東上線「大山」徒歩6分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F905%2F20746905%2F20746905_0064.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21845237/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21845237/",
+  "name": "再開発が進む板橋区「大山」駅から徒歩6分の立地に存する大規模レジデンス",
+  "price": 8690,
+  "area": 71.68,
+  "layout": "3LDK+S（納戸）",
+  "built": "2025年1月",
+  "access": "東武東上線「大山」徒歩6分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F237%2F21845237%2F21845237_0016.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21200038/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21200038/",
+  "name": "2026年新規リフォーム後未入居♪",
+  "price": 8980,
+  "area": 67.1,
+  "layout": "3LDK",
+  "built": "2012年10月",
+  "access": "東武東上線「大山」徒歩6分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F038%2F21200038%2F21200038_0038.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22116868/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22116868/",
+  "name": "大山西町（大山駅） 9180万円",
+  "price": 9180,
+  "area": 69.42,
+  "layout": "3LDK",
+  "built": "2018年10月",
+  "access": "東武東上線「大山」徒歩9分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F868%2F22116868%2F22116868_0001.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21266632/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21266632/",
+  "name": "大山西町（大山駅） 9480万円",
+  "price": 9480,
+  "area": 77.44,
+  "layout": "3LDK",
+  "built": "2005年1月",
+  "access": "東武東上線「大山」徒歩5分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F632%2F21266632%2F21266632_0047.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22038050/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22038050/",
+  "name": "大山町（大山駅） 9500万円",
+  "price": 9500,
+  "area": 74.75,
+  "layout": "3LDK",
+  "built": "1998年3月",
+  "access": "東武東上線「大山」徒歩1分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F050%2F22038050%2F22038050_0001.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21758553/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21758553/",
+  "name": "東武東上線「大山」駅まで徒歩7分・全居室収納付き・設備充実",
+  "price": 10580,
+  "area": 71.39,
+  "layout": "3LDK",
+  "built": "2023年9月",
+  "access": "東武東上線「大山」徒歩7分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F553%2F21758553%2F21758553_0032.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_79070848/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_79070848/",
+  "name": "大山町（大山駅） 1億2750万円",
+  "price": 12750,
+  "area": 71.68,
+  "layout": "3LDK",
+  "built": "2024年12月",
+  "access": "東武東上線「大山」徒歩3分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F848%2F79070848%2F79070848_0005.jpg&w=192&h=144"
+ },
+ "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22145415/": {
+  "site": "SUUMO",
+  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22145415/",
+  "name": "大山町（大山駅） 1億4990万円",
+  "price": 14990,
+  "area": 87.73,
+  "layout": "3LDK",
+  "built": "2023年9月",
+  "access": "東武東上線「大山」徒歩7分",
+  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F415%2F22145415%2F22145415_0029.jpg&w=192&h=144"
+ },
+ "https://www.homes.co.jp/mansion/b-1392850001794/": {
+  "site": "HOME'S",
+  "url": "https://www.homes.co.jp/mansion/b-1392850001794/",
+  "name": "ザ・パークハウス板橋大山大楠ノ杜",
+  "price": 11480,
+  "area": 68.66,
+  "layout": "3LDK",
   "built": "",
-  "access": "東武東上線 大山駅 徒歩6分",
-  "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500706%2Fsale%2F124%2F2%2F1%2Fkgwb.jpg&width=208&height=138"
+  "access": "東武東上線 大山駅 徒歩7分",
+  "image": "https://image.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F139285%2Fsale%2F1794%2F2%2F2%2Fgndx.jpg&width=208&height=138"
+ },
+ "https://www.homes.co.jp/mansion/b-35006120000135/": {
+  "site": "HOME'S",
+  "url": "https://www.homes.co.jp/mansion/b-35006120000135/",
+  "name": "ザ・パークハウス板橋大山大楠ノ杜",
+  "price": 10580,
+  "area": 71.39,
+  "layout": "3LDK",
+  "built": "",
+  "access": "東武東上線 大山駅 徒歩7分",
+  "image": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500612%2Fsale%2F135%2F2%2F2%2F1r0y.jpg&width=208&height=138"
  },
  "https://www.homes.co.jp/mansion/b-1388540012058/": {
   "site": "HOME'S",
@@ -31,17 +383,6 @@
   "built": "1980年01月（築47年）",
   "access": "東武東上線 大山駅 徒歩7分",
   "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F138854%2Fsale%2F12058%2F11%2F2%2Fcq3p.jpg"
- },
- "https://www.homes.co.jp/mansion/b-1267650040272/": {
-  "site": "HOME'S",
-  "url": "https://www.homes.co.jp/mansion/b-1267650040272/",
-  "name": "藤和シティホームズ板橋大山弐番館",
-  "price": 6490,
-  "area": 59.52,
-  "layout": "3LDK",
-  "built": "1995年11月（築32年）",
-  "access": "東武東上線 大山駅 徒歩5分",
-  "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F126765%2Fsale%2F40272%2F11%2F3%2Fte52.jpg"
  },
  "https://www.homes.co.jp/mansion/b-1420270003746/": {
   "site": "HOME'S",
@@ -98,6 +439,17 @@
   "access": "東武東上線 大山駅 徒歩8分",
   "image": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500704%2Fsale%2F524%2F11%2F6%2F5x5r.jpg"
  },
+ "https://www.homes.co.jp/mansion/b-1267650040272/": {
+  "site": "HOME'S",
+  "url": "https://www.homes.co.jp/mansion/b-1267650040272/",
+  "name": "藤和シティホームズ板橋大山弐番館",
+  "price": 6490,
+  "area": 59.52,
+  "layout": "3LDK",
+  "built": "1995年11月（築32年）",
+  "access": "東武東上線 大山駅 徒歩5分",
+  "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F126765%2Fsale%2F40272%2F11%2F3%2Fte52.jpg"
+ },
  "https://www.homes.co.jp/mansion/b-1358110013560/": {
   "site": "HOME'S",
   "url": "https://www.homes.co.jp/mansion/b-1358110013560/",
@@ -146,6 +498,17 @@
   "site": "HOME'S",
   "url": "https://www.homes.co.jp/mansion/b-35006120000135/#room1",
   "name": "ザ・パークハウス板橋大山大楠ノ杜",
+  "price": 11480,
+  "area": 68.66,
+  "layout": "3LDK",
+  "built": "2023年09月（築4年）",
+  "access": "東武東上線 大山駅 徒歩7分",
+  "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F139285%2Fsale%2F1794%2F1%2F1%2Fxnv4.jpg"
+ },
+ "https://www.homes.co.jp/mansion/b-35006120000135/#room2": {
+  "site": "HOME'S",
+  "url": "https://www.homes.co.jp/mansion/b-35006120000135/#room2",
+  "name": "ザ・パークハウス板橋大山大楠ノ杜",
   "price": 14990,
   "area": 87.73,
   "layout": "3LDK",
@@ -153,9 +516,9 @@
   "access": "東武東上線 大山駅 徒歩7分",
   "image": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3501218%2Fsale%2F56%2F11%2F1%2Fg0id.jpg"
  },
- "https://www.homes.co.jp/mansion/b-35006120000135/#room2": {
+ "https://www.homes.co.jp/mansion/b-35006120000135/#room3": {
   "site": "HOME'S",
-  "url": "https://www.homes.co.jp/mansion/b-35006120000135/#room2",
+  "url": "https://www.homes.co.jp/mansion/b-35006120000135/#room3",
   "name": "ザ・パークハウス板橋大山大楠ノ杜",
   "price": 10580,
   "area": 71.39,
@@ -174,6 +537,17 @@
   "built": "2006年03月（築21年）",
   "access": "東武東上線 大山駅 徒歩8分",
   "image": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F147298%2Fsale%2F445%2F11%2F3%2Fk6a8.jpg"
+ },
+ "https://www.homes.co.jp/mansion/b-1472980000434/": {
+  "site": "HOME'S",
+  "url": "https://www.homes.co.jp/mansion/b-1472980000434/",
+  "name": "Brillia板橋大山",
+  "price": 8980,
+  "area": 67.1,
+  "layout": "3LDK",
+  "built": "2012年10月（築15年）",
+  "access": "東武東上線 大山駅 徒歩6分",
+  "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F147298%2Fsale%2F434%2F11%2F1%2Fel51.jpg"
  },
  "https://www.homes.co.jp/mansion/b-1417040006708/": {
   "site": "HOME'S",
@@ -340,10 +714,10 @@
   "image": null,
   "access": "東武東上線 「大山」駅 徒歩10分"
  },
- "https://www.athome.co.jp/mansion/1175523637/": {
+ "https://www.athome.co.jp/mansion/1022402991/": {
   "site": "at home",
-  "url": "https://www.athome.co.jp/mansion/1175523637/",
-  "name": "ザ・パークハウス板橋大山大楠ノ杜 ５１４ ３ＬＤＫ",
+  "url": "https://www.athome.co.jp/mansion/1022402991/",
+  "name": "ザ・パークハウス板橋大山大楠ノ杜 5階 ３ＬＤＫ",
   "price": 14990,
   "area": 87.73,
   "layout": "3LDK",
@@ -351,10 +725,10 @@
   "image": null,
   "access": "東武東上線 「大山」駅 徒歩7分"
  },
- "https://www.athome.co.jp/mansion/1022402991/": {
+ "https://www.athome.co.jp/mansion/1175523637/": {
   "site": "at home",
-  "url": "https://www.athome.co.jp/mansion/1022402991/",
-  "name": "ザ・パークハウス板橋大山大楠ノ杜 5階 ３ＬＤＫ",
+  "url": "https://www.athome.co.jp/mansion/1175523637/",
+  "name": "ザ・パークハウス板橋大山大楠ノ杜 ５１４ ３ＬＤＫ",
   "price": 14990,
   "area": 87.73,
   "layout": "3LDK",
@@ -549,137 +923,16 @@
   "image": null,
   "access": "東武東上線 「大山」駅 徒歩10分"
  },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22340193/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22340193/",
-  "name": "大山東町（大山駅） 6490万円",
-  "price": 6490,
-  "area": 59.52,
+ "https://www.homes.co.jp/mansion/b-35007060000124/": {
+  "site": "HOME'S",
+  "url": "https://www.homes.co.jp/mansion/b-35007060000124/",
+  "name": "ジオ板橋大山",
+  "price": 8590,
+  "area": 68.61,
   "layout": "3LDK",
-  "built": "1995年11月",
-  "access": "東武東上線「大山」徒歩5分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F193%2F22340193%2F22340193_0001.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20001223/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20001223/",
-  "name": "角部屋住戸♪内装工事(25年9月完工済)",
-  "price": 6680,
-  "area": 64.96,
-  "layout": "3LDK",
-  "built": "2000年5月",
-  "access": "東武東上線「大山」徒歩10分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F223%2F20001223%2F20001223_0011.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22412618/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22412618/",
-  "name": "■1階テラス専用庭のあるお部屋■2025年共用部大規模修繕工事実施",
-  "price": 6980,
-  "area": 66.32,
-  "layout": "3LDK",
-  "built": "2012年7月",
-  "access": "東武東上線「大山」徒歩8分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F618%2F22412618%2F22412618_0040.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22064065/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22064065/",
-  "name": "大京穴吹不動産が売主のリノベーション物件×南向き角住戸",
-  "price": 7448,
-  "area": 75.55,
-  "layout": "3LDK",
-  "built": "2003年1月",
-  "access": "東武東上線「大山」徒歩8分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F065%2F22064065%2F22064065_0010.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22283340/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22283340/",
-  "name": "内廊下設計×2024年築×子育て利便の住まい",
-  "price": 7580,
-  "area": 67.72,
-  "layout": "3LDK",
-  "built": "2024年8月",
-  "access": "東武東上線「大山」徒歩8分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F340%2F22283340%2F22283340_0018.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22329808/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22329808/",
-  "name": "駅徒歩3分×角住戸×2沿線利用可能×日々の暮らしをペットと共に",
-  "price": 7980,
-  "area": 66.74,
-  "layout": "3LDK",
-  "built": "2012年9月",
-  "access": "東武東上線「大山」徒歩10分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F808%2F22329808%2F22329808_0014.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21912240/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21912240/",
-  "name": "■三井のリハウス■南向きバルコニー、陽当り良好三井不動産(株)旧分譲",
-  "price": 8780,
-  "area": 85.54,
-  "layout": "3LDK",
-  "built": "2003年1月",
-  "access": "東武東上線「大山」徒歩8分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F240%2F21912240%2F21912240_0010.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22346776/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22346776/",
-  "name": "【当社売主】新規リノベーション実施15階建14階部分、角住戸",
-  "price": 9970,
-  "area": 65.95,
-  "layout": "3LDK",
-  "built": "2012年2月",
-  "access": "東武東上線「大山」徒歩4分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F776%2F22346776%2F22346776_0002.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22343992/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22343992/",
-  "name": "【当社売主物件】7階部分／東南・南西角住戸／ペット飼育可（※細則有）",
-  "price": 11970,
-  "area": 77.78,
-  "layout": "3LDK",
-  "built": "2023年9月",
-  "access": "東武東上線「大山」徒歩7分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F992%2F22343992%2F22343992_0002.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22138548/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22138548/",
-  "name": "◆当社売主◆2023年築・北東角部屋　約20.1帖の開放感のあるLDK",
-  "price": 14990,
-  "area": 87.73,
-  "layout": "3LDK",
-  "built": "2023年9月",
-  "access": "東武東上線「大山」徒歩7分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F548%2F22138548%2F22138548_0001.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20310847/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20310847/",
-  "name": "【売主物件】◎再開発の進む大山◎南向き×上層階◎リノベ6月末完成",
-  "price": 4099,
-  "area": 64.92,
-  "layout": "3LDK",
-  "built": "1979年9月",
-  "access": "東武東上線「大山」徒歩9分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F847%2F20310847%2F20310847_0021.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21477157/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21477157/",
-  "name": "栄町（大山駅） 4280万円",
-  "price": 4280,
-  "area": 58.67,
-  "layout": "3LDK",
-  "built": "1995年3月",
-  "access": "東武東上線「大山」徒歩8分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F157%2F21477157%2F21477157_0001.jpg&w=192&h=144"
+  "built": "",
+  "access": "東武東上線 大山駅 徒歩6分",
+  "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500706%2Fsale%2F124%2F2%2F1%2Fkgwb.jpg&width=208&height=138"
  },
  "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20156959/": {
   "site": "SUUMO",
@@ -692,204 +945,6 @@
   "access": "東武東上線「大山」徒歩7分",
   "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F959%2F20156959%2F20156959_0006.jpg&w=192&h=144"
  },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22193279/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22193279/",
-  "name": "【当社売主】大山駅徒歩5分×9階角住戸！収納充実のリノベーション物件",
-  "price": 6490,
-  "area": 59.52,
-  "layout": "3LDK",
-  "built": "1995年11月",
-  "access": "東武東上線「大山」徒歩5分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F279%2F22193279%2F22193279_0001.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21884318/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21884318/",
-  "name": "リフォーム済み×南西角部屋　◇室内大変綺麗です◇",
-  "price": 6680,
-  "area": 64.96,
-  "layout": "3LDK",
-  "built": "2000年6月",
-  "access": "東武東上線「大山」徒歩10分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F318%2F21884318%2F21884318_0001.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22293183/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22293183/",
-  "name": "熊野町（大山駅） 6680万円",
-  "price": 6680,
-  "area": 64.96,
-  "layout": "3LDK",
-  "built": "2000年5月",
-  "access": "東武東上線「大山」徒歩10分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F183%2F22293183%2F22293183_0001.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22342409/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22342409/",
-  "name": "大山町（大山駅） 6980万円",
-  "price": 6980,
-  "area": 60.76,
-  "layout": "3LDK",
-  "built": "1997年3月",
-  "access": "東武東上線「大山」徒歩1分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F409%2F22342409%2F22342409_0001.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21397346/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21397346/",
-  "name": "2026年7月末フルリノベーション完成♪ハッピーロード商店街徒歩8分♪",
-  "price": 7480,
-  "area": 70.1,
-  "layout": "3LDK",
-  "built": "2006年3月",
-  "access": "東武東上線「大山」徒歩8分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F346%2F21397346%2F21397346_0001.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22407287/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22407287/",
-  "name": "2025年新築　築浅マンション。池袋へ5分の快適アクセス【大山】駅徒歩６分。",
-  "price": 7980,
-  "area": 68.4,
-  "layout": "3LDK",
-  "built": "2025年1月",
-  "access": "東武東上線「大山」徒歩6分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F287%2F22407287%2F22407287_0001.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21977883/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21977883/",
-  "name": "仲町（大山駅） 8180万円",
-  "price": 8180,
-  "area": 68.47,
-  "layout": "3LDK",
-  "built": "2025年1月",
-  "access": "東武東上線「大山」徒歩6分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F883%2F21977883%2F21977883_0022.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21846595/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21846595/",
-  "name": "「大山」駅徒歩6分。2025年築、充実の共用施設とゆとりの3LDK住戸",
-  "price": 8190,
-  "area": 68.4,
-  "layout": "3LDK",
-  "built": "2025年1月",
-  "access": "東武東上線「大山」徒歩6分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F595%2F21846595%2F21846595_0001.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21088887/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21088887/",
-  "name": "大山町（大山駅） 8280万円",
-  "price": 8280,
-  "area": 63.27,
-  "layout": "3LDK",
-  "built": "2012年2月",
-  "access": "東武東上線「大山」徒歩4分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F887%2F21088887%2F21088887_0038.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20746905/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_20746905/",
-  "name": "野村の仲介＋高田馬場センター・最上階10階／南西向き住戸",
-  "price": 8590,
-  "area": 68.61,
-  "layout": "3LDK",
-  "built": "2025年1月",
-  "access": "東武東上線「大山」徒歩6分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F905%2F20746905%2F20746905_0064.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21845237/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21845237/",
-  "name": "仲町（大山駅） 8690万円",
-  "price": 8690,
-  "area": 71.68,
-  "layout": "3LDK+S（納戸）",
-  "built": "2025年1月",
-  "access": "東武東上線「大山」徒歩6分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F237%2F21845237%2F21845237_0016.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21200038/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21200038/",
-  "name": "2026年新規リフォーム後未入居♪",
-  "price": 8980,
-  "area": 67.1,
-  "layout": "3LDK",
-  "built": "2012年10月",
-  "access": "東武東上線「大山」徒歩6分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F038%2F21200038%2F21200038_0038.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22116868/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22116868/",
-  "name": "大山西町（大山駅） 9180万円",
-  "price": 9180,
-  "area": 69.42,
-  "layout": "3LDK",
-  "built": "2018年10月",
-  "access": "東武東上線「大山」徒歩9分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F868%2F22116868%2F22116868_0001.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21266632/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21266632/",
-  "name": "大山西町（大山駅） 9480万円",
-  "price": 9480,
-  "area": 77.44,
-  "layout": "3LDK",
-  "built": "2005年1月",
-  "access": "東武東上線「大山」徒歩5分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F632%2F21266632%2F21266632_0047.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22038050/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22038050/",
-  "name": "大山町（大山駅） 9500万円",
-  "price": 9500,
-  "area": 74.75,
-  "layout": "3LDK",
-  "built": "1998年3月",
-  "access": "東武東上線「大山」徒歩1分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F050%2F22038050%2F22038050_0001.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21758553/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_21758553/",
-  "name": "東武東上線「大山」駅まで徒歩7分・全居室収納付き・設備充実",
-  "price": 10580,
-  "area": 71.39,
-  "layout": "3LDK",
-  "built": "2023年9月",
-  "access": "東武東上線「大山」徒歩7分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F553%2F21758553%2F21758553_0032.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_79070848/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_79070848/",
-  "name": "大山町（大山駅） 1億2750万円",
-  "price": 12750,
-  "area": 71.68,
-  "layout": "3LDK",
-  "built": "2024年12月",
-  "access": "東武東上線「大山」徒歩3分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F848%2F79070848%2F79070848_0005.jpg&w=192&h=144"
- },
- "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22145415/": {
-  "site": "SUUMO",
-  "url": "https://suumo.jp/ms/chuko/tokyo/sc_itabashi/nc_22145415/",
-  "name": "大山町（大山駅） 1億4990万円",
-  "price": 14990,
-  "area": 87.73,
-  "layout": "3LDK",
-  "built": "2023年9月",
-  "access": "東武東上線「大山」徒歩7分",
-  "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F415%2F22145415%2F22145415_0029.jpg&w=192&h=144"
- },
  "https://www.homes.co.jp/mansion/b-1552210004602/": {
   "site": "HOME'S",
   "url": "https://www.homes.co.jp/mansion/b-1552210004602/",
@@ -900,16 +955,5 @@
   "built": "1979年09月（築48年）",
   "access": "東武東上線 大山駅 徒歩9分",
   "image": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F155221%2Fsale%2F4602%2F11%2F7%2Fr6yd.jpg"
- },
- "https://www.homes.co.jp/mansion/b-35006120000135/": {
-  "site": "HOME'S",
-  "url": "https://www.homes.co.jp/mansion/b-35006120000135/",
-  "name": "ザ・パークハウス板橋大山大楠ノ杜",
-  "price": 10580,
-  "area": 71.39,
-  "layout": "3LDK",
-  "built": "",
-  "access": "東武東上線 大山駅 徒歩7分",
-  "image": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3500612%2Fsale%2F135%2F2%2F2%2F1r0y.jpg&width=208&height=138"
  }
 }
